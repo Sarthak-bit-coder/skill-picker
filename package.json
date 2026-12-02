@@ -1,0 +1,15 @@
+{
+  "name": "skill-picker",
+  "version": "1.0.0",
+  "description": "A manual-only Claude Code skill that scans every skill you have installed, inspects your project (and live site), and recommends the best few for the job.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/Sarthak-bit-coder/skill-picker.git" },
+  "bugs": { "url": "https://github.com/Sarthak-bit-coder/skill-picker/issues" },
+  "homepage": "https://github.com/Sarthak-bit-coder/skill-picker#readme"
+}

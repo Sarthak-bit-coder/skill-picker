@@ -1,0 +1,10 @@
+{
+  "name": "skill-picker",
+  "description": "Manual /skill-picker command: scans every skill you have installed, inspects your project and live site, and recommends the best few for the job, then waits for your approval.",
+  "version": "1.0.0",
+  "author": { "name": "Sarthak-bit-coder" },
+  "homepage": "https://github.com/Sarthak-bit-coder/skill-picker",
+  "repository": "https://github.com/Sarthak-bit-coder/skill-picker",
+  "license": "MIT",
+  "keywords": ["skills", "router", "skill-selection", "claude-code", "productivity"]
+}

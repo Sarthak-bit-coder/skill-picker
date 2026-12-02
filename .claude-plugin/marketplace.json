@@ -1,0 +1,16 @@
+{
+  "name": "skill-picker",
+  "owner": { "name": "Sarthak-bit-coder" },
+  "metadata": { "description": "skill-picker: pick the right skills for the job instead of scrolling hundreds of them." },
+  "plugins": [
+    {
+      "name": "skill-picker",
+      "source": "./",
+      "description": "Manual /skill-picker command: scans every skill you have installed, inspects your project and live site, and recommends the best few for the job, then waits for your approval.",
+      "version": "1.0.0",
+      "author": { "name": "Sarthak-bit-coder" },
+      "license": "MIT",
+      "keywords": ["skills", "router", "skill-selection"]
+    }
+  ]
+}
